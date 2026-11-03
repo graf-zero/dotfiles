@@ -1,0 +1,5 @@
+
+# Aetheria: relative include, independent of the local style switcher.
+config-file = themes/ArchAetheria
+font-family = "Iosevka Nerd Font Mono"
+
