@@ -7,6 +7,7 @@ Plasma/Dolphin colors, and the SDDM theme. Arch Linux, Wayland, Aetheria.
 
 | Directory | Scope |
 | --- | --- |
+| config/bash | Bash prompt using terminal palette colors |
 | config/hypr | Hyprland Lua, key bindings, Noctalia startup, Aetheria borders |
 | config/niri | Niri, Polish keyboard layout, Ghostty, Fuzzel; no panel or screen locker |
 | config/ghostty | Aetheria and Iosevka Nerd Font Mono |
@@ -20,6 +21,15 @@ Plasma/Dolphin colors, and the SDDM theme. Arch Linux, Wayland, Aetheria.
 Review and install the files manually. Back up existing settings outside
 this repository before replacing them. Files under `config/NAME/` belong
 in `~/.config/NAME/`. Check dependencies and existing settings before copying.
+
+For the Bash prompt, copy `config/bash/prompt.bash` to `~/.config/bash/prompt.bash`
+and source it from your existing `~/.bashrc` after any other `PS1` setting:
+
+```bash
+source ~/.config/bash/prompt.bash
+```
+
+This changes the prompt in all Bash terminals; its colors follow the terminal palette.
 
 For Kitty, if you do not have a configuration yet, run from this repository:
 

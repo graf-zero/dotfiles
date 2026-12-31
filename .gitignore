@@ -7,6 +7,8 @@
 !/PUBLISHING.md
 !/MANIFEST.sha256
 !/config/
+!/config/bash/
+!/config/bash/prompt.bash
 !/config/hypr/
 !/config/hypr/hyprland.lua
 !/config/hypr/themes/
