@@ -3,3 +3,9 @@
 config-file = themes/ArchAetheria
 font-family = "Iosevka Nerd Font Mono"
 
+# Compact tabs and a subtle Aetheria highlight.
+window-theme = ghostty
+gtk-titlebar-style = tabs
+gtk-wide-tabs = false
+gtk-toolbar-style = raised-border
+gtk-custom-css = ~/.config/ghostty/active-tab.css

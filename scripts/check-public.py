@@ -6,7 +6,7 @@ import re
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = frozenset(['.gitignore', 'LICENSES/Aetheria-MIT.txt', 'LICENSES/GPL-2.0-or-later.txt', 'LICENSES/GPL-3.0-or-later.txt', 'LICENSES/Hyprland-BSD-3-Clause.txt', 'LICENSES/LGPL-2.0-or-later.txt', 'MANIFEST.sha256', 'PRIVACY.md', 'PUBLISHING.md', 'README.md', 'SOURCES.md', 'config/ghostty/config.ghostty', 'config/ghostty/themes/ArchAetheria', 'config/hypr/hyprland.lua', 'config/hypr/themes/aetheria.lua', 'config/kitty/kitty.conf', 'config/niri/config.kdl', 'config/noctalia/99-aetheria.toml', 'config/noctalia/palettes/Aetheria.json', 'plasma/color-schemes/Aetheria.colors', 'scripts/check-public.py', 'system/sddm.conf.d/90-silent.conf'])
+ALLOWED = frozenset(['.gitignore', 'LICENSES/Aetheria-MIT.txt', 'LICENSES/GPL-2.0-or-later.txt', 'LICENSES/GPL-3.0-or-later.txt', 'LICENSES/Hyprland-BSD-3-Clause.txt', 'LICENSES/LGPL-2.0-or-later.txt', 'MANIFEST.sha256', 'PRIVACY.md', 'PUBLISHING.md', 'README.md', 'SOURCES.md', 'config/ghostty/active-tab.css', 'config/ghostty/config.ghostty', 'config/ghostty/themes/ArchAetheria', 'config/hypr/hyprland.lua', 'config/hypr/themes/aetheria.lua', 'config/kitty/kitty.conf', 'config/niri/config.kdl', 'config/noctalia/99-aetheria.toml', 'config/noctalia/palettes/Aetheria.json', 'plasma/color-schemes/Aetheria.colors', 'scripts/check-public.py', 'system/sddm.conf.d/90-silent.conf'])
 
 def main():
     errors = []

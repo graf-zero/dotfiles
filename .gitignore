@@ -17,6 +17,7 @@
 !/config/niri/config.kdl
 !/config/ghostty/
 !/config/ghostty/config.ghostty
+!/config/ghostty/active-tab.css
 !/config/ghostty/themes/
 !/config/ghostty/themes/ArchAetheria
 !/config/noctalia/

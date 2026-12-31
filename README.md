@@ -29,8 +29,9 @@ cp -n config/kitty/kitty.conf ~/.config/kitty/kitty.conf
 kitty
 ```
 
-Ghostty needs both files under `config/ghostty`; the include path is relative
-to `config.ghostty`. Hyprland needs its main file and `themes/aetheria.lua`.
+Ghostty needs the configuration, CSS, and theme files under `config/ghostty`;
+the theme include is relative to `config.ghostty`. The active-tab highlight
+uses an Aetheria-specific color. Hyprland needs its main file and `themes/aetheria.lua`.
 The module path is resolved from the location of the configuration file.
 Dependencies: Hyprland, Noctalia, Ghostty, Dolphin, wpctl, brightnessctl,
 and playerctl. Niri also uses Fuzzel and xwayland-satellite.
